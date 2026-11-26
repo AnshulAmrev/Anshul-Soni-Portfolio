@@ -1,0 +1,25 @@
+/* Stylised technology icons for the floating hero logos.
+   To use an official logo instead, drop the file in assets/tech/ and set
+   image: "assets/tech/<file>.svg" on that entry in content.js (heroLogos). */
+window.TECH_ICONS = {
+  powerapps: `<svg viewBox="0 0 48 48"><defs><linearGradient id="tiPA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E48CC7"/><stop offset="1" stop-color="#742774"/></linearGradient></defs>
+    <path d="M6 10 L24 4 L24 44 L6 38 Z" fill="#B8338F"/><path d="M24 4 L42 10 L42 38 L24 44 Z" fill="url(#tiPA)"/><path d="M14 18 L32 24 L14 30 Z" fill="#fff" opacity=".9"/></svg>`,
+  powerautomate: `<svg viewBox="0 0 48 48"><path d="M4 8 H24 L36 24 L24 40 H4 L16 24 Z" fill="#0066FF"/><path d="M18 8 H32 L44 24 L32 40 H18 L30 24 Z" fill="#69A9FF" opacity=".9"/></svg>`,
+  powerbi: `<svg viewBox="0 0 48 48"><rect x="26" y="4" width="12" height="40" rx="3" fill="#E6AD10"/><rect x="17" y="14" width="12" height="30" rx="3" fill="#F2C811"/><rect x="8" y="24" width="12" height="20" rx="3" fill="#FCE58C"/></svg>`,
+  dataverse: `<svg viewBox="0 0 48 48"><defs><linearGradient id="tiDV" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3CCB7F"/><stop offset="1" stop-color="#0B6A3A"/></linearGradient></defs>
+    <path d="M24 4 C35 4 44 13 44 24 C44 35 35 44 24 44 C13 44 4 35 4 24 C4 13 13 4 24 4 Z M24 14 C18.5 14 14 18.5 14 24 C14 29.5 18.5 34 24 34 C29.5 34 34 29.5 34 24 C34 18.5 29.5 14 24 14Z" fill="url(#tiDV)"/><circle cx="24" cy="24" r="5" fill="#88E1AD"/></svg>`,
+  copilotstudio: `<svg viewBox="0 0 48 48"><defs><linearGradient id="tiCS" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0FB5AE"/><stop offset=".45" stop-color="#2F6BFF"/><stop offset=".75" stop-color="#A855F7"/><stop offset="1" stop-color="#F97316"/></linearGradient></defs>
+    <path d="M16 6 H30 C34 6 36 9 35 13 L28 36 C27 40 24 42 20 42 H10 C7 42 5 39 6 36 L13 12 C14 8 15 6 16 6Z" fill="url(#tiCS)"/><path d="M30 12 H38 C41 12 43 15 42 18 L36 38 C35 41 33 42 30 42 H24 C27 41 29 39 30 36Z" fill="url(#tiCS)" opacity=".75"/></svg>`,
+  azure: `<svg viewBox="0 0 48 48"><defs><linearGradient id="tiAZ" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3CCBF4"/><stop offset="1" stop-color="#0063B1"/></linearGradient></defs>
+    <path d="M18 6 H28 L14 42 H4 Z" fill="url(#tiAZ)"/><path d="M28 6 L44 42 H16 L30 34 L22 24 Z" fill="#0078D4"/></svg>`,
+  dynamics: `<svg viewBox="0 0 48 48"><defs><linearGradient id="tiD3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2BB6F5"/><stop offset="1" stop-color="#0B3FAE"/></linearGradient></defs>
+    <path d="M10 4 L38 16 L38 30 L22 38 L22 26 L10 30 Z" fill="url(#tiD3)"/><path d="M10 30 L22 26 L22 38 L10 44 Z" fill="#0B53CE"/></svg>`,
+  logicapps: `<svg viewBox="0 0 48 48"><path d="M12 12 L36 24 M12 12 L12 36 M12 36 L36 24" stroke="#59B4D9" stroke-width="3"/><circle cx="12" cy="12" r="7" fill="#0072C6"/><circle cx="12" cy="36" r="7" fill="#0072C6"/><circle cx="36" cy="24" r="8" fill="#3999C6"/></svg>`,
+  sharepoint: `<svg viewBox="0 0 48 48"><circle cx="22" cy="16" r="12" fill="#036C70"/><circle cx="32" cy="27" r="10" fill="#1A9BA1"/><circle cx="23" cy="36" r="8" fill="#37C6D0"/><rect x="4" y="14" width="20" height="20" rx="3" fill="#03787C"/><text x="14" y="29" text-anchor="middle" font-family="Segoe UI,Arial" font-weight="700" font-size="14" fill="#fff">S</text></svg>`,
+  powerpages: `<svg viewBox="0 0 48 48"><defs><linearGradient id="tiPP" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C084FC"/><stop offset="1" stop-color="#6B21A8"/></linearGradient></defs>
+    <rect x="6" y="6" width="36" height="36" rx="8" fill="url(#tiPP)"/><rect x="12" y="14" width="24" height="4" rx="2" fill="#fff"/><rect x="12" y="22" width="16" height="4" rx="2" fill="#fff" opacity=".8"/><rect x="12" y="30" width="20" height="4" rx="2" fill="#fff" opacity=".6"/></svg>`,
+  csharp: `<svg viewBox="0 0 48 48"><path d="M24 3 L42 13.5 V34.5 L24 45 L6 34.5 V13.5 Z" fill="#68217A"/><text x="24" y="30" text-anchor="middle" font-family="Segoe UI,Arial" font-weight="700" font-size="15" fill="#fff">C#</text></svg>`,
+  javascript: `<svg viewBox="0 0 48 48"><rect x="4" y="4" width="40" height="40" rx="4" fill="#F7DF1E"/><text x="30" y="38" text-anchor="middle" font-family="Segoe UI,Arial" font-weight="800" font-size="16" fill="#111">JS</text></svg>`,
+  sql: `<svg viewBox="0 0 48 48"><ellipse cx="24" cy="10" rx="16" ry="6" fill="#4FA3E0"/><path d="M8 10 V38 C8 41.3 15.2 44 24 44 C32.8 44 40 41.3 40 38 V10 C40 13.3 32.8 16 24 16 C15.2 16 8 13.3 8 10Z" fill="#1F6FB2"/><path d="M8 20 C8 23.3 15.2 26 24 26 C32.8 26 40 23.3 40 20 M8 29 C8 32.3 15.2 35 24 35 C32.8 35 40 32.3 40 29" stroke="#4FA3E0" stroke-width="2" fill="none"/></svg>`,
+  openai: `<svg viewBox="0 0 48 48"><g fill="none" stroke="#10A37F" stroke-width="3.2"><ellipse cx="24" cy="24" rx="18" ry="7"/><ellipse cx="24" cy="24" rx="18" ry="7" transform="rotate(60 24 24)"/><ellipse cx="24" cy="24" rx="18" ry="7" transform="rotate(120 24 24)"/></g><circle cx="24" cy="24" r="3.5" fill="#10A37F"/></svg>`,
+};
